@@ -1,0 +1,6 @@
+Scenario,Strategy,Iteration,MatchingRows,AffectedRows,ElapsedMs,AllocatedBytes,PeakWorkingSetBytes,MaterializedEntities,TrackedEntities,SelectStatements,UpdateStatements,DbCommandExecutions,ReaderExecutions,NonQueryExecutions
+C-batch-default-1000,Tracked,1,1000,1000,478.88389999999998,14019008,127254528,1000,1000,1,1000,25,25,0
+C-batch-default-1000,Tracked,2,1000,1000,837.43340000000001,14018976,127508480,1000,1000,1,1000,25,25,0
+C-batch-default-1000,Tracked,3,1000,1000,684.3415,14019312,127209472,1000,1000,1,1000,25,25,0
+C-batch-default-1000,Tracked,4,1000,1000,459.95510000000002,14018912,122626048,1000,1000,1,1000,25,25,0
+C-batch-default-1000,Tracked,5,1000,1000,443.75920000000002,14018912,122949632,1000,1000,1,1000,25,25,0

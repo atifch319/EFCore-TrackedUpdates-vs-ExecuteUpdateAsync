@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>15.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Company>EFCore Bulk Update Demo</Company>
+    <Product>EFCore-TrackedUpdates-vs-ExecuteUpdateAsync</Product>
+    <Authors>EF Core Performance Benchmark</Authors>
+    <NeutralLanguage>en</NeutralLanguage>
+  </PropertyGroup>
+</Project>

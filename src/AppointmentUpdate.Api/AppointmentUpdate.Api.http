@@ -1,0 +1,11 @@
+@AppointmentUpdate.Api_HostAddress = http://localhost:5088
+
+GET {{AppointmentUpdate.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{AppointmentUpdate.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

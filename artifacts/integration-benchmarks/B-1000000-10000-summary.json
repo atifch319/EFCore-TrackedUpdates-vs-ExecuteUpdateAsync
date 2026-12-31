@@ -1,0 +1,30 @@
+[
+  {
+    "Strategy": "ExecuteUpdate",
+    "Samples": 10,
+    "MatchingRows": 10000,
+    "AffectedRows": 10000,
+    "MedianElapsedMs": 1183.2732,
+    "StdDevElapsedMs": 422.39869927648584,
+    "MedianAllocatedBytes": 64632,
+    "MedianSelectStatements": 0,
+    "MedianUpdateStatements": 1,
+    "MedianDbCommands": 1,
+    "MaterializedEntities": 0,
+    "TrackedEntities": 0
+  },
+  {
+    "Strategy": "Tracked",
+    "Samples": 10,
+    "MatchingRows": 10000,
+    "AffectedRows": 10000,
+    "MedianElapsedMs": 4094.7592,
+    "StdDevElapsedMs": 606.6403906653836,
+    "MedianAllocatedBytes": 139587828,
+    "MedianSelectStatements": 1,
+    "MedianUpdateStatements": 10000,
+    "MedianDbCommands": 240,
+    "MaterializedEntities": 10000,
+    "TrackedEntities": 10000
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "Strategy": "RawSql",
+    "Samples": 10,
+    "MatchingRows": 50000,
+    "AffectedRows": 50000,
+    "MedianElapsedMs": 4238.8694,
+    "StdDevElapsedMs": 748.0843132416394,
+    "MedianAllocatedBytes": 56936,
+    "MedianSelectStatements": 0,
+    "MedianUpdateStatements": 1,
+    "MedianDbCommands": 1,
+    "MaterializedEntities": 0,
+    "TrackedEntities": 0
+  },
+  {
+    "Strategy": "Tracked",
+    "Samples": 10,
+    "MatchingRows": 50000,
+    "AffectedRows": 50000,
+    "MedianElapsedMs": 19486.434849999998,
+    "StdDevElapsedMs": 1352.6968310863535,
+    "MedianAllocatedBytes": 690444688,
+    "MedianSelectStatements": 1,
+    "MedianUpdateStatements": 50000,
+    "MedianDbCommands": 1192,
+    "MaterializedEntities": 50000,
+    "TrackedEntities": 50000
+  },
+  {
+    "Strategy": "ExecuteUpdate",
+    "Samples": 10,
+    "MatchingRows": 50000,
+    "AffectedRows": 50000,
+    "MedianElapsedMs": 4168.061900000001,
+    "StdDevElapsedMs": 725.0678800119811,
+    "MedianAllocatedBytes": 65176,
+    "MedianSelectStatements": 0,
+    "MedianUpdateStatements": 1,
+    "MedianDbCommands": 1,
+    "MaterializedEntities": 0,
+    "TrackedEntities": 0
+  }
+]

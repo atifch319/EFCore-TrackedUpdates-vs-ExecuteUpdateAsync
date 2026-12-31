@@ -1,0 +1,3 @@
+The first plan capture failed because SET STATISTICS XML OFF ran while a DataReader was still open.
+The capture code was fixed and the plans in this directory were regenerated from actual SQL Server XML.
+See tracked-select.plan.xml and set-based-update.plan.xml.

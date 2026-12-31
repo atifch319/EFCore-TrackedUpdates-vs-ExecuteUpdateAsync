@@ -1,0 +1,9 @@
+Operators:
+- Index Update (Update)
+- Sort (Sort)
+- Filter (Filter)
+- Split (Split)
+- Clustered Index Update (Update)
+- Compute Scalar (Compute Scalar)
+- Parallelism (Gather Streams)
+- Index Seek (Index Seek)

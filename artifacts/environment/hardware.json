@@ -1,0 +1,9 @@
+{
+    "Cpu":  "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
+    "Cores":  4,
+    "LogicalProcessors":  8,
+    "RamBytes":  25634836480,
+    "OsCaption":  "Microsoft Windows 11 Pro",
+    "OsVersion":  "10.0.26300",
+    "DotnetSdk":  "11.0.100"
+}

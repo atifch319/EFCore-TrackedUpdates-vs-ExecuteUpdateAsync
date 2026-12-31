@@ -1,0 +1,16 @@
+[
+  {
+    "Strategy": "Tracked",
+    "Samples": 5,
+    "MatchingRows": 1000,
+    "AffectedRows": 1000,
+    "MedianElapsedMs": 587.0314,
+    "StdDevElapsedMs": 115.34847223952731,
+    "MedianAllocatedBytes": 13972784,
+    "MedianSelectStatements": 1,
+    "MedianUpdateStatements": 1000,
+    "MedianDbCommands": 11,
+    "MaterializedEntities": 1000,
+    "TrackedEntities": 1000
+  }
+]

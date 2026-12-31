@@ -1,0 +1,13 @@
+{
+  "TrackedAffectedRows": 10000,
+  "SetBasedAffectedRows": 10000,
+  "TrackedUpdatedIds": 10000,
+  "SetBasedUpdatedIds": 10000,
+  "SameUpdatedIds": true,
+  "SameUpdatedCount": true,
+  "NoRemainingEligible": true,
+  "OtherClinicsUnchanged": true,
+  "SoftDeletedUnchanged": true,
+  "CompletedUnchanged": true,
+  "Passed": true
+}

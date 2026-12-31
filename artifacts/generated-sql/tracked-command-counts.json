@@ -1,0 +1,7 @@
+{
+  "DbCommandExecutions": 240,
+  "SelectStatements": 1,
+  "UpdateStatements": 10000,
+  "ReaderExecutions": 240,
+  "SampleBatchUpdateCount": 42
+}

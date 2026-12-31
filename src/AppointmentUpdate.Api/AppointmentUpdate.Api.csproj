@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>AppointmentUpdate.Api</RootNamespace>
+    <UserSecretsId>efcore-tracked-vs-executeupdate-demo</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AppointmentUpdate.Core\AppointmentUpdate.Core.csproj" />
+    <ProjectReference Include="..\AppointmentUpdate.Infrastructure\AppointmentUpdate.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" />
+  </ItemGroup>
+</Project>

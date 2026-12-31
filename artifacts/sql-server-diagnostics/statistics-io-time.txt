@@ -1,0 +1,32 @@
+Diagnostic capture on 1,000,000-row table with 10,000 matching rows.
+These STATISTICS IO/TIME values were captured separately from the primary timed benchmark loop.
+
+Full-row SELECT (representative of tracked materialization query shape):
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+SQL Server parse and compile time: 
+   CPU time = 207 ms, elapsed time = 207 ms.
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+Table 'Appointments'. Scan count 9, logical reads 18337, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+
+ SQL Server Execution Times:
+   CPU time = 1015 ms,  elapsed time = 196 ms.
+
+Set-based UPDATE:
+SQL Server parse and compile time: 
+   CPU time = 0 ms, elapsed time = 0 ms.
+SQL Server parse and compile time: 
+   CPU time = 204 ms, elapsed time = 204 ms.
+Table 'Appointments'. Scan count 8, logical reads 64632, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.
+
+ SQL Server Execution Times:
+   CPU time = 538 ms,  elapsed time = 539 ms.
+
+Limitations:
+- Captured with SQL Server STATISTICS IO/TIME, not inside the EF Core interceptor measurement scope.
+- Cache was warm if physical reads = 0.
+- SELECT projected the appointment columns used by materialization; it is not a substitute for the batched tracked UPDATE commands.

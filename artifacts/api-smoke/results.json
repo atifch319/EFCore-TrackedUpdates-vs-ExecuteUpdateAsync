@@ -1,0 +1,25 @@
+{
+  "environment": "Demo",
+  "healthLive": "Healthy",
+  "healthReady": "Healthy",
+  "openApi": "AppointmentUpdate.Api | v1",
+  "invalidClinicStatus": 400,
+  "notes": "Tracked and raw SQL smoke calls after reset each affected 10000 rows. The first set-based smoke call after an unrestored diagnostic UPDATE affected 0 rows, which is the expected idempotent result when no pending matching rows remain.",
+  "tracked": {
+    "strategyName": "TrackedEntityUpdates",
+    "affectedRows": 10000,
+    "durationMs": 4247.1985,
+    "materializedEntities": 10000,
+    "trackedEntities": 10000,
+    "dbCommandExecutions": 240,
+    "selectStatements": 1,
+    "updateStatements": 10000
+  },
+  "rawSql": {
+    "strategyName": "ParameterizedRawSql",
+    "affectedRows": 10000,
+    "durationMs": 1002.3792,
+    "dbCommandExecutions": 1,
+    "updateStatements": 1
+  }
+}

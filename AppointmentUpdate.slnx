@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AppointmentUpdate.Api/AppointmentUpdate.Api.csproj" />
+    <Project Path="src/AppointmentUpdate.Core/AppointmentUpdate.Core.csproj" />
+    <Project Path="src/AppointmentUpdate.Infrastructure/AppointmentUpdate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AppointmentUpdate.IntegrationTests/AppointmentUpdate.IntegrationTests.csproj" />
+    <Project Path="tests/AppointmentUpdate.UnitTests/AppointmentUpdate.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/AppointmentUpdate.Benchmarks/AppointmentUpdate.Benchmarks.csproj" />
+    <Project Path="benchmarks/AppointmentUpdate.IntegrationRunner/AppointmentUpdate.IntegrationRunner.csproj" />
+  </Folder>
+</Solution>

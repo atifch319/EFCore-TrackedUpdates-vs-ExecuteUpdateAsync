@@ -1,0 +1,15 @@
+{
+  "Strategy": "ExecuteUpdateAsync",
+  "AffectedRows": 50000,
+  "ElapsedMs": 6489.2097,
+  "LogBefore": {
+    "TotalLogSizeBytes": 1283448832,
+    "UsedLogSpaceBytes": 134164480,
+    "UsedLogSpacePercent": 10.453433990478516
+  },
+  "LogAfter": {
+    "TotalLogSizeBytes": 1283448832,
+    "UsedLogSpaceBytes": 154468352,
+    "UsedLogSpacePercent": 12.035411834716797
+  }
+}
